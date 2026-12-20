@@ -1,6 +1,8 @@
 # Análise e limpeza do player Android PA03 (MTK6750)
 
-Registro do processo feito em 17/12/2026 em um "Portable Android MP3/MP4 Player" comprado no AliExpress: análise de segurança, remoção de bloatware e instalação do app Ondas.
+Registro do processo feito em 17/12/2026 em um ["Portable Android MP3/MP4 Player" comprado no AliExpress](https://pt.aliexpress.com/item/1005012293419334.html?spm=a2g0o.order_list.order_list_main.5.46a7caa4NwXPdZ&gatewayAdapt=glo2bra): análise de segurança, remoção de bloatware e instalação do app Ondas.
+
+<img src="assets/device.jpeg" alt="Player PA03 rodando o app Ondas na tela de trending" width="360">
 
 ## Resumo
 
@@ -12,7 +14,7 @@ Registro do processo feito em 17/12/2026 em um "Portable Android MP3/MP4 Player"
 
 ## Hardware
 
-Valores lidos do próprio aparelho via ADB, não do anúncio.
+Valores lidos do próprio aparelho via ADB, não do [anúncio](https://pt.aliexpress.com/item/1005012293419334.html?spm=a2g0o.order_list.order_list_main.5.46a7caa4NwXPdZ&gatewayAdapt=glo2bra).
 
 | Item | Valor |
 |---|---|
